@@ -1,5 +1,9 @@
 # @fairdataihub/config
 
+> [!IMPORTANT]
+> This project is archived and no longer maintained.
+> 
+
 ![NPM](https://img.shields.io/npm/l/@fairdataihub/config)
 ![NPM](https://img.shields.io/npm/v/@fairdataihub/config)
 ![GitHub Workflow Status](https://github.com/fairdataihub/config/actions/workflows/release.yml/badge.svg?branch=main)
